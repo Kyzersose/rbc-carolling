@@ -1,0 +1,99 @@
+.house-list {
+  padding: 1rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.house-list h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: #2d3748;
+}
+
+.house-list-description {
+  font-size: 0.875rem;
+  color: #718096;
+  margin-bottom: 1rem;
+}
+
+.house-list-empty {
+  color: #a0aec0;
+  font-style: italic;
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.house-list-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+.house-item {
+  padding: 0.75rem;
+  background: #f7fafc;
+  border: 2px solid #e2e8f0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.house-item:hover {
+  background: #edf2f7;
+  border-color: #cbd5e0;
+}
+
+.house-item.start-point {
+  background: #c6f6d5;
+  border-color: #48bb78;
+}
+
+.house-item-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.house-item-name {
+  font-weight: 600;
+  color: #2d3748;
+  flex: 1;
+}
+
+.route-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background-color: #4299e1;
+  color: white;
+  border-radius: 50%;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.start-badge {
+  background-color: #48bb78;
+  color: white;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.house-item-address {
+  font-size: 0.875rem;
+  color: #4a5568;
+  margin-bottom: 0.25rem;
+}
+
+.house-item-coords {
+  font-size: 0.75rem;
+  color: #a0aec0;
+  font-family: 'Courier New', monospace;
+}

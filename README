@@ -1,0 +1,79 @@
+# RBC Carolling Route Planner
+
+A web application to help plan optimal carolling routes using interactive maps.
+
+## Features
+
+1. Upload house data from a CSV spreadsheet
+2. Display all houses on an interactive map
+3. Optimize route planning to visit many houses efficiently
+4. Choose a custom starting point
+5. View the optimized route with numbered markers
+
+## Technology Stack
+
+- React + Vite
+- Leaflet.js for mapping (OpenStreetMap)
+- PapaParse for CSV parsing
+- Nearest-neighbor route optimization algorithm
+- Docker for containerized development
+
+## Getting Started
+
+### Prerequisites
+
+- Docker and Docker Compose installed on your machine
+
+### Running the Application
+
+1. Build and start the Docker container:
+   ```bash
+   docker-compose up --build
+   ```
+
+2. Open your browser and navigate to:
+   ```
+   http://localhost:5173
+   ```
+
+3. The application will be running with hot-reload enabled.
+
+### Stopping the Application
+
+Press `Ctrl+C` in the terminal, or run:
+```bash
+docker-compose down
+```
+
+## CSV File Format
+
+Create a CSV file with the following columns:
+- `name` - Name of the household (optional)
+- `address` - Street address (optional)
+- `lat` - Latitude coordinate (required)
+- `lng` - Longitude coordinate (required)
+
+Example (see `sample-houses.csv`):
+```csv
+name,address,lat,lng
+Smith Family,123 Main St,43.6532,-79.3832
+Johnson House,456 Oak Ave,43.6542,-79.3842
+Williams Residence,789 Elm Rd,43.6522,-79.3822
+```
+
+## How to Use
+
+1. Upload your CSV file using the "Choose CSV File" button
+2. All houses will appear on the map
+3. Click any house in the list to set it as your starting point
+4. The app will automatically calculate the optimal route using nearest-neighbor algorithm
+5. View the numbered route on the map
+
+## Development
+
+The app runs in a Docker container with the following features:
+- Hot module reloading for instant updates
+- Port 5173 exposed for browser access
+- Volume mounting for live code changes
+
+To make changes, simply edit the files in the `src/` directory and the browser will automatically refresh.
